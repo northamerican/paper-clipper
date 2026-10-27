@@ -2,6 +2,9 @@
 
 Use Clipper's boolean and offsetting operations in Paper.js
 
+> [!TIP]
+> October 2026: Consider using native offsetting functionality now built into paper.js: https://github.com/paperjs/paper.js/pull/2422
+
 [Paper.js](https://github.com/paperjs/paper.js) is a vector graphics scripting library.  
 [js-angusj-clipper](https://github.com/xaviergonz/js-angusj-clipper) is a library with polygon offsetting and boolean operations. For optimal performance, it uses the original C++ version of [Clipper](https://sourceforge.net/projects/polyclipping/) via WebAssembly.
 
